@@ -1,5 +1,3 @@
-/// <reference types="vitest" />
-
 import { expect, test } from "vitest";
 import { getStravaHttpSafeErrorCode } from "@/lib/stravaErrors";
 
